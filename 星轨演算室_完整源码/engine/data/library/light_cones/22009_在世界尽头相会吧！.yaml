@@ -1,0 +1,9 @@
+light_cone_id: '22009'
+name: 在世界尽头相会吧！
+rarity: 4
+path: Elation
+base_stats:
+  hp: 846.72
+  atk: 476.28
+  def: 396.9
+hooks: []

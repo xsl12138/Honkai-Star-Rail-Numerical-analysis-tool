@@ -1,0 +1,151 @@
+actor_id: '1515'
+name: 耀嘉音
+level: 80
+path: harmony
+element: quantum
+base_stats:
+  hp: 1241.856
+  atk: 659.736
+  def: 460.845
+  spd: 99
+  crit_rate: 0.05
+  crit_dmg: 0.5
+  max_energy: 240
+  dmg_bonus:
+    quantum: 0.224
+trace_stat_effects:
+  atk_pct: 0.18
+  spd: 5
+actions:
+- action_id: '151501'
+  name: 旋足，跃动轻音
+  action_type: basic
+  target_type: single
+  damage_type: quantum
+  skill_point_cost: 0
+  skill_point_gain: 1
+  toughness_dmg: 10
+  energy_gain: 20
+  scaling:
+  - atk: 0.5
+  - atk: 0.6
+  - atk: 0.7
+  - atk: 0.8
+  - atk: 0.9
+  - atk: 1
+  - atk: 1.1
+  - atk: 1.2
+  - atk: 1.3
+  - atk: 1.4
+- action_id: '151502'
+  name: 虹光为你闪耀
+  action_type: skill
+  target_type: self
+  damage_type: none
+  skill_point_cost: 1
+  skill_point_gain: 0
+  toughness_dmg: 0
+  energy_gain: 30
+- action_id: '151503'
+  name: 星夜的安可曲
+  action_type: ultimate
+  target_type: aoe
+  damage_type: quantum
+  skill_point_cost: 0
+  skill_point_gain: 0
+  toughness_dmg: 20
+  energy_gain: 5
+  energy_cost: 240
+  scaling:
+  - atk: 1.6
+  - atk: 1.76
+  - atk: 1.92
+  - atk: 2.08
+  - atk: 2.24
+  - atk: 2.4
+  - atk: 2.6
+  - atk: 2.8
+  - atk: 3
+  - atk: 3.2
+  - atk: 3.36
+  - atk: 3.52
+  - atk: 3.68
+  - atk: 3.84
+  - atk: 4
+- action_id: '151508'
+  name: 高歌，倾落华彩
+  action_type: basic
+  target_type: aoe
+  damage_type: quantum
+  skill_point_cost: 0
+  skill_point_gain: 1
+  toughness_dmg: 10
+  energy_gain: 20
+  scaling:
+  - atk: 0.8
+  - atk: 0.96
+  - atk: 1.12
+  - atk: 1.28
+  - atk: 1.44
+  - atk: 1.6
+  - atk: 1.76
+  - atk: 1.92
+  - atk: 2.08
+  - atk: 2.24
+- action_id: '151512'
+  name: 共舞，跃动轻音
+  action_type: basic
+  target_type: blast
+  damage_type: quantum
+  skill_point_cost: 0
+  skill_point_gain: 0
+  toughness_dmg: 10
+  energy_gain: 0
+  scaling:
+  - atk: 0.9
+  - atk: 1.08
+  - atk: 1.26
+  - atk: 1.44
+  - atk: 1.62
+  - atk: 1.8
+  - atk: 1.98
+  - atk: 2.16
+  - atk: 2.34
+  - atk: 2.52
+  scaling_blast:
+  - atk: 0.45
+  - atk: 0.54
+  - atk: 0.63
+  - atk: 0.72
+  - atk: 0.81
+  - atk: 0.9
+  - atk: 0.99
+  - atk: 1.08
+  - atk: 1.17
+  - atk: 1.26
+eidolons:
+  E1:
+    name: 用鼓点，让群星律动
+    skill_level_overrides: {}
+  E2:
+    name: 夕阳落入她眼眸
+    skill_level_overrides: {}
+  E3:
+    name: 嘘~不要告诉风儿
+    skill_level_overrides:
+      skill: 2
+      talent: 2
+  E4:
+    name: 一人的日子两面微糊
+    skill_level_overrides: {}
+  E5:
+    name: 刻录灵魂的唱针
+    skill_level_overrides:
+      ultimate: 2
+      basic: 1
+  E6:
+    name: 直到舞台亮灯
+    skill_level_overrides: {}
+caveats:
+- text: 结界按施放时生效，切分音按耀嘉音回合计时。额外伤害按本次命中目标计算。
+  level: pending

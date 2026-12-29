@@ -1,0 +1,9 @@
+light_cone_id: '21066'
+name: 放个短假
+rarity: 4
+path: Elation
+base_stats:
+  hp: 952.56
+  atk: 423.36
+  def: 396.9
+hooks: []

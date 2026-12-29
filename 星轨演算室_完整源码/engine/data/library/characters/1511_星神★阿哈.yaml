@@ -1,0 +1,148 @@
+actor_id: '1511'
+name: 星神★阿哈
+level: 80
+path: elation
+element: quantum
+base_stats:
+  hp: 1047.816
+  atk: 679.14
+  def: 509.355
+  spd: 94
+  crit_rate: 0.05
+  crit_dmg: 0.5
+  max_energy: 0
+trace_stat_effects:
+  crit_dmg: 0.373
+  crit_rate: 0.12
+  spd: 5
+actions:
+- action_id: '151101'
+  name: 点星，开幕！
+  action_type: basic
+  target_type: single
+  damage_type: quantum
+  skill_point_cost: 0
+  skill_point_gain: 1
+  toughness_dmg: 10
+  energy_gain: 0
+  scaling:
+  - elation: 0.25
+  - elation: 0.3
+  - elation: 0.35
+  - elation: 0.4
+  - elation: 0.45
+  - elation: 0.5
+  - elation: 0.55
+  - elation: 0.6
+  - elation: 0.65
+  - elation: 0.7
+- action_id: '151102'
+  name: 此乃令使，阿哈认证™
+  action_type: skill
+  target_type: aoe
+  damage_type: quantum
+  skill_point_cost: 1
+  skill_point_gain: 0
+  toughness_dmg: 10
+  energy_gain: 0
+  scaling:
+  - elation: 0.25
+  - elation: 0.275
+  - elation: 0.3
+  - elation: 0.325
+  - elation: 0.35
+  - elation: 0.375
+  - elation: 0.4062
+  - elation: 0.4375
+  - elation: 0.4688
+  - elation: 0.5
+  - elation: 0.525
+  - elation: 0.55
+  - elation: 0.575
+  - elation: 0.6
+  - elation: 0.625
+- action_id: '151103'
+  name: 啊哈！宇宙笑点大爆炸
+  action_type: ultimate
+  target_type: aoe
+  damage_type: quantum
+  skill_point_cost: 0
+  skill_point_gain: 0
+  toughness_dmg: 20
+  energy_gain: 0
+  ult_cost_resource: wish
+  ult_cost_amount: 8
+  scaling:
+  - elation: 1.2
+  - elation: 1.28
+  - elation: 1.36
+  - elation: 1.44
+  - elation: 1.52
+  - elation: 1.6
+  - elation: 1.7
+  - elation: 1.8
+  - elation: 1.9
+  - elation: 2
+  - elation: 2.08
+  - elation: 2.16
+  - elation: 2.24
+  - elation: 2.32
+  - elation: 2.4
+- action_id: '151120'
+  name: 满月，是神在的时间
+  action_type: elation_skill
+  target_type: aoe
+  damage_type: quantum
+  skill_point_cost: 0
+  skill_point_gain: 0
+  toughness_dmg: 10
+  energy_gain: 0
+  scaling:
+  - elation: 0.3
+  - elation: 0.33
+  - elation: 0.36
+  - elation: 0.39
+  - elation: 0.42
+  - elation: 0.45
+  - elation: 0.4875
+  - elation: 0.525
+  - elation: 0.5625
+  - elation: 0.6
+  - elation: 0.63
+  - elation: 0.66
+  - elation: 0.69
+  - elation: 0.72
+  - elation: 0.75
+eidolons:
+  E1:
+    name: 谁在太初噤声时笑场
+    skill_level_overrides: {}
+  E2:
+    name: 在祂的眼睛和你之间
+    skill_level_overrides: {}
+  E3:
+    name: 牌叠起，令悲喜轮回
+    skill_level_overrides:
+      ultimate: 2
+      basic: 1
+      elation_skill: 1
+  E4:
+    name: 黑箱一个玩笑的命运
+    skill_level_overrides: {}
+  E5:
+    name: 台前幕后，是我非我
+    skill_level_overrides:
+      skill: 2
+      talent: 2
+      elation_skill: 1
+  E6:
+    name: 因为神说：你就是欢愉
+    skill_level_overrides: {}
+caveats:
+- text: 愿力独立结算。未模拟欢愉负债、受盾回愿力、部分队友的升格专属效果。
+  level: pending
+elation_number: 10000
+custom_resources:
+  wish:
+    name: 愿力
+    max: 10

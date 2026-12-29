@@ -1,0 +1,6 @@
+relic_set_id: '329'
+name: 神的瞬息欢愉
+set_2pc:
+  desc: 使装备者的速度提高6%。当装备者的欢愉度大于等于40%时，进入战斗时立刻使行动提前40%。
+  stat_effects:
+    spd_pct: 0.06

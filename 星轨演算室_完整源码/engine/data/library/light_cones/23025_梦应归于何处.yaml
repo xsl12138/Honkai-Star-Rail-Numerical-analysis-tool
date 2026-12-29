@@ -1,0 +1,106 @@
+light_cone_id: '23025'
+name: 梦应归于何处
+rarity: 5
+path: Warrior
+base_stats:
+  hp: 1164.2399999999998
+  atk: 476.28
+  def: 529.2
+lookup_tables:
+  break_effect:
+  - 0.6
+  - 0.7
+  - 0.8
+  - 0.9
+  - 1.0
+  param_2:
+  - 0.24
+  - 0.28
+  - 0.32
+  - 0.36
+  - 0.4
+  param_3:
+  - 0.2
+  - 0.2
+  - 0.2
+  - 0.2
+  - 0.2
+  param_4:
+  - 2.0
+  - 2.0
+  - 2.0
+  - 2.0
+  - 2.0
+variable_bindings:
+- self.break_effect_param = lookup_table("break_effect", index=$build.light_cone.superimposition - 1)
+- self.param_2 = lookup_table("param_2", index=$build.light_cone.superimposition - 1)
+- self.param_3 = lookup_table("param_3", index=$build.light_cone.superimposition - 1)
+- self.param_4 = lookup_table("param_4", index=$build.light_cone.superimposition - 1)
+hooks:
+- event: on_battle_start
+  condition: path_of($self) == 'destruction'
+  effects:
+  - effect_type: apply_modifier
+    target: self
+    modifier:
+      modifier_id: LC_23025_BREAK_EFFECT
+      name: 梦应归于何处·击破特攻
+      modifier_type: buff
+      duration: 0
+      dispellable: false
+      stack_mode: replace
+      stat_effects:
+        break_effect: $self.break_effect_param
+- event: on_break
+  condition: path_of($self) == 'destruction' && $event.source == $self.actor_id
+  effects:
+  - effect_type: apply_modifier
+    target: $event.target
+    modifier:
+      modifier_id: LC_23025_ROUTED_SPD
+      name: 溃败·减速
+      modifier_type: debuff
+      duration: 2
+      stack_mode: replace
+      stat_effects:
+        spd_pct: -$self.param_3
+  - effect_type: apply_modifier
+    target: $event.target
+    modifier:
+      modifier_id: LC_23025_ROUTED_VULN
+      name: 溃败·击破易伤
+      modifier_type: debuff
+      duration: 2
+      stack_mode: replace
+      hit_condition: "$event.action_type == 'break' || $event.action_type == 'super_break'"
+      stat_effects:
+        vulnerability: $self.param_2
+
+- event: on_super_break
+  condition: path_of($self) == 'destruction' && $event.source == $self.actor_id
+  effects:
+  - effect_type: apply_modifier
+    target: $event.target
+    modifier:
+      modifier_id: LC_23025_ROUTED_SPD
+      name: 溃败·减速
+      modifier_type: debuff
+      duration: 2
+      stack_mode: replace
+      stat_effects:
+        spd_pct: -$self.param_3
+  - effect_type: apply_modifier
+    target: $event.target
+    modifier:
+      modifier_id: LC_23025_ROUTED_VULN
+      name: 溃败·击破易伤
+      modifier_type: debuff
+      duration: 2
+      stack_mode: replace
+      hit_condition: "$event.action_type == 'break' || $event.action_type == 'super_break'"
+      stat_effects:
+        vulnerability: $self.param_2
+
+caveats:
+  - text: "溃败按装备者的击破及超击破结算，首次击破与挂上溃败的先后顺序待实测。"
+    level: approx

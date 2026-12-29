@@ -1,0 +1,9 @@
+light_cone_id: '23064'
+name: 向浪花掷下盛夏
+rarity: 5
+path: Elation
+base_stats:
+  hp: 952.56
+  atk: 582.12
+  def: 529.2
+hooks: []

@@ -1,0 +1,9 @@
+light_cone_id: '23066'
+name: 雨天请勿排班
+rarity: 5
+path: Warrior
+base_stats:
+  hp: 952.56
+  atk: 582.12
+  def: 529.2
+hooks: []

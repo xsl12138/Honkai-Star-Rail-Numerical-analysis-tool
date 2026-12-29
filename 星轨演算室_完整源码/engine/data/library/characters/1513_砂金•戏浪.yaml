@@ -1,0 +1,168 @@
+actor_id: '1513'
+name: 砂金•戏浪
+level: 80
+path: elation
+element: quantum
+base_stats:
+  hp: 1164.24
+  atk: 485.1
+  def: 606.375
+  spd: 107
+  crit_rate: 0.05
+  crit_dmg: 0.5
+  max_energy: 130
+trace_stat_effects:
+  crit_rate: 0.187
+  spd: 9
+  elation: 0.1
+actions:
+- action_id: '151301'
+  name: 激流，正中红心
+  action_type: basic
+  target_type: single
+  damage_type: quantum
+  skill_point_cost: 0
+  skill_point_gain: 1
+  toughness_dmg: 10
+  energy_gain: 20
+  scaling:
+  - atk: 0.5
+  - atk: 0.6
+  - atk: 0.7
+  - atk: 0.8
+  - atk: 0.9
+  - atk: 1
+  - atk: 1.1
+  - atk: 1.2
+  - atk: 1.3
+  - atk: 1.4
+- action_id: '151302'
+  name: 绝杀，热砂沸腾
+  action_type: skill
+  target_type: aoe
+  damage_type: quantum
+  skill_point_cost: 1
+  skill_point_gain: 0
+  toughness_dmg: 10
+  energy_gain: 30
+  scaling:
+  - atk: 1.2
+  - atk: 1.32
+  - atk: 1.44
+  - atk: 1.56
+  - atk: 1.68
+  - atk: 1.8
+  - atk: 1.95
+  - atk: 2.1
+  - atk: 2.25
+  - atk: 2.4
+  - atk: 2.52
+  - atk: 2.64
+  - atk: 2.76
+  - atk: 2.88
+  - atk: 3
+- action_id: '151303'
+  name: 胜局，凌越飓浪之上
+  action_type: ultimate
+  target_type: aoe
+  damage_type: quantum
+  skill_point_cost: 0
+  skill_point_gain: 0
+  toughness_dmg: 20
+  energy_gain: 5
+  energy_cost: 130
+  scaling:
+  - atk: 2.4
+  - atk: 2.56
+  - atk: 2.72
+  - atk: 2.88
+  - atk: 3.04
+  - atk: 3.2
+  - atk: 3.4
+  - atk: 3.6
+  - atk: 3.8
+  - atk: 4
+  - atk: 4.16
+  - atk: 4.32
+  - atk: 4.48
+  - atk: 4.64
+  - atk: 4.8
+- action_id: '151320'
+  name: 举杯！敬炽烈一夏
+  action_type: elation_skill
+  target_type: aoe
+  damage_type: quantum
+  skill_point_cost: 0
+  skill_point_gain: 0
+  toughness_dmg: 10
+  energy_gain: 5
+  scaling:
+  - elation: 0.3
+  - elation: 0.33
+  - elation: 0.36
+  - elation: 0.39
+  - elation: 0.42
+  - elation: 0.45
+  - elation: 0.4875
+  - elation: 0.525
+  - elation: 0.5625
+  - elation: 0.6
+  - elation: 0.63
+  - elation: 0.66
+  - elation: 0.69
+  - elation: 0.72
+  - elation: 0.75
+- action_id: '151321'
+  name: All in！敬炽烈一夏
+  action_type: elation_skill
+  target_type: aoe
+  damage_type: quantum
+  skill_point_cost: 0
+  skill_point_gain: 0
+  toughness_dmg: 10
+  energy_gain: 5
+  scaling:
+  - elation: 0.3
+  - elation: 0.33
+  - elation: 0.36
+  - elation: 0.39
+  - elation: 0.42
+  - elation: 0.45
+  - elation: 0.4875
+  - elation: 0.525
+  - elation: 0.5625
+  - elation: 0.6
+  - elation: 0.63
+  - elation: 0.66
+  - elation: 0.69
+  - elation: 0.72
+  - elation: 0.75
+eidolons:
+  E1:
+    name: 抵作筹码的假日
+    skill_level_overrides: {}
+  E2:
+    name: 闲情如海潮涨落
+    skill_level_overrides: {}
+  E3:
+    name: 冰镇的午后邀约
+    skill_level_overrides:
+      skill: 2
+      talent: 2
+      elation_skill: 1
+  E4:
+    name: 无需同阳光交易
+    skill_level_overrides: {}
+  E5:
+    name: 掷身于满贯风暴
+    skill_level_overrides:
+      ultimate: 2
+      basic: 1
+      elation_skill: 1
+  E6:
+    name: 将往日兑作一场狂飙
+    skill_level_overrides: {}
+caveats:
+- text: 弹射按固定顺序选取目标；单欢愉时追加攻击标签未模拟。
+  level: pending
+elation_number: 156

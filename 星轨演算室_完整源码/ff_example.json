@@ -1,0 +1,7 @@
+{"eid":2,"cone":"23025","rank":1,"wear":true,"suit":"119","orb":"316","body":"atk_pct","feet":"spd","sphere":"atk_pct","rope":"break_effect","gear":{
+"head":[["atk",21],["atk_pct",12.1],["crit_rate",3.2],["break_effect",17.5]],
+"hand":[["hp_pct",3.8],["def_pct",5.4],["spd",6.6],["break_effect",18.7]],
+"body":[["hp_pct",3.4],["spd",6.9],["crit_dmg",6.4],["break_effect",17.5]],
+"feet":[["atk",35],["hp_pct",3.4],["effect_hit",8.2],["break_effect",23.3]],
+"sphere":[["hp",38],["spd",4.3],["effect_res",11.6],["break_effect",16.8]],
+"rope":[["hp",38],["def_pct",4.8],["spd",8.9],["effect_hit",8.2]]}}

@@ -1,0 +1,9 @@
+light_cone_id: '23055'
+name: 献给明日的色彩
+rarity: 5
+path: Elation
+base_stats:
+  hp: 1058.4
+  atk: 476.28
+  def: 595.35
+hooks: []

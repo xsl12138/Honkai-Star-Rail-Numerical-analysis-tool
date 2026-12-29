@@ -1,0 +1,9 @@
+light_cone_id: '23065'
+name: 当第一声「阿哈」响起
+rarity: 5
+path: Elation
+base_stats:
+  hp: 952.56
+  atk: 582.12
+  def: 529.2
+hooks: []

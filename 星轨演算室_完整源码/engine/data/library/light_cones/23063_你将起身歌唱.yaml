@@ -1,0 +1,9 @@
+light_cone_id: '23063'
+name: 你将起身歌唱
+rarity: 5
+path: Memory
+base_stats:
+  hp: 1164.24
+  atk: 582.12
+  def: 396.9
+hooks: []

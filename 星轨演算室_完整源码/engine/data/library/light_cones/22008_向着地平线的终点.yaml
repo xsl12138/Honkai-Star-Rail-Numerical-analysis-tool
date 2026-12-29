@@ -1,0 +1,9 @@
+light_cone_id: '22008'
+name: 向着地平线的终点
+rarity: 4
+path: Rogue
+base_stats:
+  hp: 846.72
+  atk: 476.28
+  def: 396.9
+hooks: []
